@@ -26,8 +26,6 @@
   --shadow-2: 0 12px 34px rgba(7, 34, 60, .16);
 
   --header-h: 72px;
-  --button-gradient: linear-gradient(135deg, #147bb4 0%, #0b3c6e 100%);
-  --button-gradient-hover: linear-gradient(135deg, #0b3c6e 0%, #07223c 100%);
 }
 
 /* ---------- Base ---------- */
@@ -1106,14 +1104,14 @@ hr.dotted {
   .services-grid { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* Dégradé bleu uniforme pour tous les boutons de la boutique et de l’administration. */
+/* Bleu uni #0077AA pour tous les boutons de la boutique et de l’administration. */
 button,
 a.btn,
 input[type="button"],
 input[type="submit"],
 input[type="reset"] {
-  background: var(--button-gradient) !important;
-  border-color: #0b3c6e !important;
+  background: #0077aa !important;
+  border-color: #0077aa !important;
   color: #fff !important;
 }
 
@@ -1124,8 +1122,8 @@ a.btn:focus-visible,
 input[type="button"]:hover:not(:disabled),
 input[type="submit"]:hover:not(:disabled),
 input[type="reset"]:hover:not(:disabled) {
-  background: var(--button-gradient-hover) !important;
-  border-color: #07223c !important;
+  background: #0077aa !important;
+  border-color: #0077aa !important;
   color: #fff !important;
 }
 
