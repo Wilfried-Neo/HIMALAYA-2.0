@@ -26,6 +26,8 @@
   --shadow-2: 0 12px 34px rgba(7, 34, 60, .16);
 
   --header-h: 72px;
+  --button-gradient: linear-gradient(135deg, #147bb4 0%, #0b3c6e 100%);
+  --button-gradient-hover: linear-gradient(135deg, #0b3c6e 0%, #07223c 100%);
 }
 
 /* ---------- Base ---------- */
@@ -1104,26 +1106,26 @@ hr.dotted {
   .services-grid { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* Un seul bleu clair pour tous les boutons et liens présentés comme des boutons. */
+/* Dégradé bleu uniforme pour tous les boutons de la boutique et de l’administration. */
 button,
 a.btn,
 input[type="button"],
 input[type="submit"],
 input[type="reset"] {
-  background: var(--azure-500) !important;
-  border-color: var(--azure-500) !important;
+  background: var(--button-gradient) !important;
+  border-color: #0b3c6e !important;
   color: #fff !important;
 }
 
-button:hover,
-button:focus-visible,
+button:hover:not(:disabled),
+button:focus-visible:not(:disabled),
 a.btn:hover,
 a.btn:focus-visible,
-input[type="button"]:hover,
-input[type="submit"]:hover,
-input[type="reset"]:hover {
-  background: var(--azure-500) !important;
-  border-color: var(--azure-500) !important;
+input[type="button"]:hover:not(:disabled),
+input[type="submit"]:hover:not(:disabled),
+input[type="reset"]:hover:not(:disabled) {
+  background: var(--button-gradient-hover) !important;
+  border-color: #07223c !important;
   color: #fff !important;
 }
 
