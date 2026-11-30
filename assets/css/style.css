@@ -1103,3 +1103,39 @@ hr.dotted {
   #product-grid { grid-template-columns: repeat(4, 1fr); }
   .services-grid { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* Un seul bleu clair pour tous les boutons et liens présentés comme des boutons. */
+button,
+a.btn,
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+  background: var(--azure-500) !important;
+  border-color: var(--azure-500) !important;
+  color: #fff !important;
+}
+
+button:hover,
+button:focus-visible,
+a.btn:hover,
+a.btn:focus-visible,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background: var(--azure-500) !important;
+  border-color: var(--azure-500) !important;
+  color: #fff !important;
+}
+
+button:disabled,
+input[type="button"]:disabled,
+input[type="submit"]:disabled,
+input[type="reset"]:disabled {
+  opacity: .58;
+  cursor: not-allowed;
+}
+
+button.mode-card strong,
+button.mode-card span:not(.mode-icon) { color: #fff !important; }
+button.burger span { background: #fff; }
+button.recovery-button { padding: .35rem .9rem; border-radius: 999px; }
