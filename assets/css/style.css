@@ -99,6 +99,7 @@ a { color: var(--navy-600); }
   color: #fff;
   box-shadow: 0 6px 18px rgba(18, 84, 155, .35);
 }
+#gate-form .btn-primary { background: var(--azure-500); }
 .btn-primary:hover { box-shadow: 0 8px 24px rgba(18, 84, 155, .45); transform: translateY(-1px); }
 
 .btn-ghost {
