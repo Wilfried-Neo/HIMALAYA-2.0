@@ -265,6 +265,12 @@ a { color: var(--navy-600); }
   overflow: hidden;
   background: var(--navy-950);
 }
+@media (min-width: 900px) {
+  .hero {
+    aspect-ratio: 1280 / 853;
+    min-height: 0;
+  }
+}
 .hero-bg {
   position: absolute;
   inset: 0;
