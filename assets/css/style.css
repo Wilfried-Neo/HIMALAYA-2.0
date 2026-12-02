@@ -310,11 +310,6 @@ a { color: var(--navy-600); }
 .hero .btn-ghost { border-color: #fff; color: #fff; }
 .hero .btn-ghost:hover { background: rgba(255, 255, 255, .14); }
 
-/* L’affiche contient déjà son slogan et son appel à l’action. */
-.hero-poster { background: var(--white); }
-.hero-poster-link { display: block; width: 100%; }
-.hero-poster img { display: block; width: 100%; height: auto; }
-
 .trust-bar {
   background: var(--navy-950);
   color: #dcecF8;
