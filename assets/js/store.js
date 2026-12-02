@@ -1,10 +1,11 @@
 const HLY = (() => {
   const KEYS = { cart: 'himalaya_cart_v1' };
   const DEFAULT_PRODUCTS = [
-    { id: 'p50cl', name: 'Bouteille 50cl', format: '50 cl', price: 100, stock: 50, available: true, img: 'images/bouteille-50cl.jpg', desc: 'Format individuel, idéal pour les déplacements.' },
+    { id: 'p50cl', name: 'Bouteille 50cl', format: '50 cl', price: 100, stock: 50, available: true, img: 'images/bouteille-50cl-bleu.jpg', desc: 'Format individuel, idéal pour les déplacements.' },
     { id: 'p15l', name: 'Bouteille 1,5L', format: '1,5 L', price: 800, stock: 50, available: true, img: 'images/bouteille-15l.jpg', desc: 'Le format familial pour tous les jours.' },
+    { id: 'p12x50cl', name: 'Pack 12 × 50 cl', format: '12 × 50 cl', price: 1100, stock: 0, available: true, img: 'images/pack-12x50cl.jpg', desc: '12 bouteilles individuelles de 50 cl.' },
     { id: 'p6x15l', name: 'Pack 6 × 1,5L', format: '6 × 1,5 L', price: 4000, stock: 30, available: true, img: 'images/pack-6x15l.jpg', desc: 'L’économique : une semaine d’eau pour la famille.' },
-    { id: 'p5l', name: 'Bonbonne 5L', format: '5 L', price: 3500, stock: 20, available: true, img: 'images/bonbonne-5l.jpg', desc: 'Avec robinet : parfaite pour la maison et le bureau.' },
+    { id: 'p5l', name: 'Bonbonne 5L', format: '5 L', price: 3500, stock: 20, available: true, img: 'images/bonbonne-5l-bleue.jpg', desc: 'Grande capacité, idéale pour la maison et le bureau.' },
   ];
   const DEFAULT_SETTINGS = {
     shopName: 'Himalaya — Eau Minérale Naturelle', whatsapp: '2250709607381',
